@@ -1,0 +1,80 @@
+[
+  {
+    "file": "maker-websites-en.png",
+    "language": "en",
+    "captured_at": "2026-12-06T16:44:38.182371+08:00",
+    "source_url": "http://127.0.0.1:8826/resources/",
+    "public_page": "https://botstest.com/resources/",
+    "viewport": {
+      "width": 1440,
+      "height": 1000
+    },
+    "sha256": "55b6e900215ec01a87ce562a766052181e052c957fb44ca7aa7c6f77d6bb84cc",
+    "kind": "Actual local BotsTest page screenshot; viewport capture, not a full-page capture"
+  },
+  {
+    "file": "maker-websites-zh.png",
+    "language": "zh",
+    "captured_at": "2026-12-06T16:44:40.154032+08:00",
+    "source_url": "http://127.0.0.1:8826/zh/resources/",
+    "public_page": "https://botstest.com/zh/resources/",
+    "viewport": {
+      "width": 1440,
+      "height": 1000
+    },
+    "sha256": "a8d421bc7eaa410c014537c7040971ec5df3f374e4ea2ae184e7c4f161bf802a",
+    "kind": "Actual local BotsTest page screenshot; viewport capture, not a full-page capture"
+  },
+  {
+    "file": "robot-companies-en.png",
+    "language": "en",
+    "captured_at": "2026-12-06T16:44:37.430715+08:00",
+    "source_url": "http://127.0.0.1:8826/robots/manufacturers/",
+    "public_page": "https://botstest.com/robots/manufacturers/",
+    "viewport": {
+      "width": 1440,
+      "height": 1000
+    },
+    "sha256": "6e3ecf95ee0db713c98946a96a823fabce905e111d72836e47f24fde1c429497",
+    "kind": "Actual local BotsTest page screenshot; viewport capture, not a full-page capture"
+  },
+  {
+    "file": "robot-companies-zh.png",
+    "language": "zh",
+    "captured_at": "2026-12-06T16:44:39.482934+08:00",
+    "source_url": "http://127.0.0.1:8826/zh/robots/manufacturers/",
+    "public_page": "https://botstest.com/zh/robots/manufacturers/",
+    "viewport": {
+      "width": 1440,
+      "height": 1000
+    },
+    "sha256": "17deca4aeb98bf24eccda5d1dddb0649e7131cc98af4418f089ccf6fbf09c7da",
+    "kind": "Actual local BotsTest page screenshot; viewport capture, not a full-page capture"
+  },
+  {
+    "file": "robot-models-en.png",
+    "language": "en",
+    "captured_at": "2026-12-06T16:44:36.827856+08:00",
+    "source_url": "http://127.0.0.1:8826/robots/",
+    "public_page": "https://botstest.com/robots/",
+    "viewport": {
+      "width": 1440,
+      "height": 1000
+    },
+    "sha256": "248c0d3c1a34d99ed4d4303304fd1b8549b505df02c1850db10d95fd13d11f99",
+    "kind": "Actual local BotsTest page screenshot; viewport capture, not a full-page capture"
+  },
+  {
+    "file": "robot-models-zh.png",
+    "language": "zh",
+    "captured_at": "2026-12-06T16:44:38.892531+08:00",
+    "source_url": "http://127.0.0.1:8826/zh/robots/",
+    "public_page": "https://botstest.com/zh/robots/",
+    "viewport": {
+      "width": 1440,
+      "height": 1000
+    },
+    "sha256": "a62c4032caee9d7bff376e921bb484b4790a4b2ff7a47146578d9ad34cd05c06",
+    "kind": "Actual local BotsTest page screenshot; viewport capture, not a full-page capture"
+  }
+]

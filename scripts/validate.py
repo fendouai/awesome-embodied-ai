@@ -91,6 +91,7 @@ def main():
     for path in markdown:
         text = path.read_text()
         for target in re.findall(r"\]\(([^\s)]+)\)", text):
+            target = target.removeprefix("<").removesuffix(">")
             if target.startswith(("https://", "http://", "#", "mailto:")):
                 continue
             local = unquote(target.split("#")[0])

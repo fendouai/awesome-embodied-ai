@@ -287,6 +287,11 @@ def main():
             writer.writerow({"id": r["id"], "name": r["name"], "kind": r["kind"], "category": r["category"]["slug"], "subcategory": r["primary_subcategory"], "relevance": r["relevance"], "website": r["website"], "detail_url": r["detail_url"], "summary_en": r["summary"]["en"], "summary_zh": r["summary"]["zh-CN"], "repository_license": r["licenses"]["repository"]["identifier"], "language": r["repository"]["language"], "archived": r["repository"]["archived"], "checked_at": r["verification"]["checked_at"], "rank_updated_at": r["ranking"]["rank_updated_at"], "score": r["ranking"]["score"]})
     build_markdown(resources, snapshot, summary, "en")
     build_markdown(resources, snapshot, summary, "zh-CN")
+    # The homepage now uses the flat robot catalog; keep legacy category exports.
+    from build_readme import render
+    catalog = load(DATA / "catalog.json")
+    for filename, zh in [("README.md", False), ("README.zh-CN.md", True)]:
+        (ROOT / filename).write_text(render(catalog, zh), encoding="utf-8")
     paths = sorted([*DATA.glob("*.json"), *DATA.glob("reviews/*.json"), DATA / "resources.csv"])
     write_json(DATA / "checksums.json", {str(p.relative_to(ROOT)): hashlib.sha256(p.read_bytes()).hexdigest() for p in paths if p.name != "checksums.json"})
     print(json.dumps(summary, ensure_ascii=False))
