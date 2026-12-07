@@ -3457,6 +3457,7 @@ Images are actual screenshots of local BotsTest pages, not official product phot
 | [UniGoal · bagh2178](<https://github.com/bagh2178/UniGoal>) | Software |
 | [Unitree SDK2](<https://github.com/unitreerobotics/unitree_sdk2>) | Software |
 | [unitree_go2w_agent_sdk · grasp-lyrl](<https://github.com/grasp-lyrl/unitree_go2w_agent_sdk>) | Software |
+| [unitree-quadruped-inspection-mission · guma-robots](<https://github.com/guma-robots/unitree-quadruped-inspection-mission>) | Software |
 | [Unity-RL-Playground · loongOpen](<https://github.com/loongOpen/Unity-RL-Playground>) | Software |
 | [Unity3D_Robotics_ABB · rparak](<https://github.com/rparak/Unity3D_Robotics_ABB>) | Software |
 | [Unity3D_Robotics_UR · rparak](<https://github.com/rparak/Unity3D_Robotics_UR>) | Software |
